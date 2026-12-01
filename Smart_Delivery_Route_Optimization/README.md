@@ -4,6 +4,7 @@ A Python-based intelligent delivery route optimization system that uses graph da
 
 ---
 
+
 ## Student Details
 
 **Name:** Sheetal  
@@ -11,6 +12,7 @@ A Python-based intelligent delivery route optimization system that uses graph da
 **Roll No.:** 2601940062  
 
 ---
+
 
 ## 1. Project Overview
 
@@ -23,6 +25,7 @@ The application also provides performance benchmarking, validation test cases, a
 The complete system is integrated into a **single interactive command-line application**.
 
 ---
+
 
 ## 2. Problem Statement
 
@@ -40,6 +43,7 @@ A poorly selected route can result in:
 This project provides a computational solution by representing the delivery network as a weighted graph and applying suitable algorithms to determine efficient routes and delivery schedules.
 
 ---
+
 
 ## 3. Project Objectives
 
@@ -62,6 +66,7 @@ The main objectives of the project are:
 
 ---
 
+
 ## 4. Key Features
 
 ## 4.1 Delivery Location Management
@@ -76,6 +81,7 @@ The system allows users to:
 
 ---
 
+
 ## 4.2 Road / Edge Management
 
 The system allows users to:
@@ -88,9 +94,11 @@ The system allows users to:
 
 ---
 
+
 ## 4.3 Shortest Route Calculation
 
 The system provides two route-finding algorithms:
+
 
 ### Dijkstra's Algorithm
 
@@ -108,6 +116,7 @@ A* combines:
 This helps in efficient route searching when suitable coordinate information is available.
 
 ---
+
 
 ## 5. System Architecture
 
@@ -143,6 +152,7 @@ Each module performs a specific responsibility, making the system easier to unde
 
 ---
 
+
 ## 6. Project Modules
 
 ## 6.1 main.py
@@ -165,6 +175,7 @@ Main responsibilities:
 
 ---
 
+
 ## 6.2 graph.py
 
 `graph.py` contains the `DeliveryGraph` class.
@@ -184,6 +195,7 @@ The graph is represented using an **adjacency list**.
 
 ---
 
+
 ## 6.3 algorithms.py
 
 `algorithms.py` contains the `RouteAlgorithms` class.
@@ -198,6 +210,7 @@ The module uses `heapq` as a min-heap priority queue.
 
 ---
 
+
 ## 6.4 scheduling.py
 
 `scheduling.py` contains the `DeliveryScheduler` class.
@@ -211,6 +224,7 @@ It implements:
 These techniques help prioritize deliveries according to different business requirements.
 
 ---
+
 
 ## 6.5 benchmarking.py
 
@@ -234,6 +248,7 @@ Benchmark sizes include:
 
 ---
 
+
 ## 6.6 visualization.py
 
 `visualization.py` provides graphical representations using:
@@ -249,6 +264,7 @@ It generates:
 
 ---
 
+
 ## 6.7 validation.py
 
 `validation.py` contains validation and test scenarios.
@@ -262,6 +278,7 @@ It checks:
 - Dense graph
 
 ---
+
 
 ## 7. Data Structures Used
 
@@ -285,6 +302,7 @@ This provides efficient location identification.
 
 ---
 
+
 ## 7.2 Adjacency List
 
 The delivery network is represented using an adjacency list.
@@ -301,6 +319,7 @@ The adjacency list is memory-efficient for sparse graphs.
 
 ---
 
+
 ## 7.3 List
 
 Lists are used for:
@@ -312,6 +331,7 @@ Lists are used for:
 - Test data
 
 ---
+
 
 ## 7.4 Min Heap
 
@@ -326,6 +346,7 @@ heapq
 module is used for heap operations.
 
 ---
+
 
 ## 8. Algorithms Implemented
 
@@ -401,6 +422,7 @@ O(V + E)
 
 ---
 
+
 ## 10. Delivery Scheduling
 
 The system provides multiple scheduling strategies.
@@ -428,6 +450,7 @@ O(n log n)
 
 ---
 
+
 ## 10.2 Shortest Travel Time First
 
 Deliveries are arranged according to travel time.
@@ -441,6 +464,7 @@ O(n log n)
 ```
 
 ---
+
 
 ## 10.3 Value / Distance Ratio
 
@@ -459,6 +483,7 @@ O(n log n)
 ```
 
 ---
+
 
 ## 11. Vehicle Loading Optimization
 
@@ -483,6 +508,7 @@ The vehicle capacity is then used to select suitable deliveries.
 This approach is based on a greedy / knapsack-style strategy.
 
 ---
+
 
 ## 12. Benchmarking
 
@@ -527,6 +553,7 @@ Actual runtime values depend on the computer and execution environment.
 
 ---
 
+
 ## 13. Validation and Testing
 
 The system includes multiple validation scenarios.
@@ -539,6 +566,7 @@ Checks whether the system can correctly find a route in a normal connected graph
 
 ---
 
+
 ## Test Case 2 — Unreachable Destination
 
 Tests a graph where the destination has no reachable path from the source.
@@ -550,6 +578,7 @@ Destination is unreachable.
 ```
 
 ---
+
 
 ## Test Case 3 — Negative Weight
 
@@ -565,6 +594,7 @@ Negative weights are rejected because Dijkstra's Algorithm requires non-negative
 
 ---
 
+
 ## Test Case 4 — Single Node
 
 Tests a graph containing only one node.
@@ -578,6 +608,7 @@ Distance: 0
 
 ---
 
+
 ## Test Case 5 — Dense Graph
 
 Tests a graph with a large number of connections between nodes.
@@ -585,6 +616,7 @@ Tests a graph with a large number of connections between nodes.
 **Expected Result:** The shortest route is successfully calculated.
 
 ---
+
 
 ## 14. Complexity Analysis
 
@@ -601,6 +633,7 @@ Tests a graph with a large number of connections between nodes.
 | Visualization | Depends on V and E | O(V+E) |
 
 ---
+
 
 ## 15. Time and Space Complexity Concepts
 
@@ -629,6 +662,7 @@ E = Number of edges / roads
 
 ---
 
+
 ## 16. Visualization
 
 The system provides three major visual outputs.
@@ -644,6 +678,7 @@ Displays:
 
 ---
 
+
 ## 16.2 Optimal Route
 
 Displays:
@@ -655,6 +690,7 @@ Displays:
 - Total route distance
 
 ---
+
 
 ## 16.3 Runtime Scalability Chart
 
@@ -671,6 +707,7 @@ This helps analyze how execution time changes as the graph size increases.
 
 ---
 
+
 ## 17. Technology Stack
 
 | Technology | Purpose |
@@ -686,6 +723,7 @@ This helps analyze how execution time changes as the graph size increases.
 | PyCharm | Development environment |
 
 ---
+
 
 ## 18. Installation Requirements
 
@@ -710,6 +748,7 @@ python -m pip install -r requirements.txt
 
 ---
 
+
 ## 19. How to Run the Project
 
 ## Step 1 — Open Project
@@ -722,6 +761,7 @@ Smart_Delivery_Route_Optimization
 
 ---
 
+
 ## Step 2 — Open Terminal
 
 In PyCharm:
@@ -732,6 +772,7 @@ View → Tool Windows → Terminal
 
 ---
 
+
 ## Step 3 — Install Dependencies
 
 Run:
@@ -741,6 +782,7 @@ python -m pip install -r requirements.txt
 ```
 
 ---
+
 
 ## Step 4 — Run Main Application
 
@@ -757,6 +799,7 @@ Run 'main'
 ```
 
 ---
+
 
 ## 20. Main Menu
 
@@ -784,6 +827,7 @@ The application provides the following options:
 
 ---
 
+
 ## 21. Sample Route
 
 A sample delivery network contains:
@@ -805,6 +849,7 @@ D1 → H1 → H2 → C1
 The system calculates the total route distance automatically.
 
 ---
+
 
 ## 22. Project Directory Structure
 
@@ -838,6 +883,7 @@ Smart_Delivery_Route_Optimization/
 
 ---
 
+
 ## 23. Input Validation
 
 The system validates several types of incorrect input.
@@ -857,6 +903,7 @@ This prevents invalid graph data from being added to the system.
 
 ---
 
+
 ## 24. Advantages of the System
 
 The system provides the following benefits:
@@ -872,6 +919,7 @@ The system provides the following benefits:
 - Practical application of DSA concepts
 
 ---
+
 
 ## 25. Limitations
 
@@ -890,6 +938,7 @@ These features can be added in future versions.
 
 ---
 
+
 ##26. Future Enhancements
 
 The project can be extended with:
@@ -907,6 +956,7 @@ The project can be extended with:
 
 ---
 
+
 ## 27. Applications
 
 The system can be useful in:
@@ -921,6 +971,7 @@ The system can be useful in:
 - Distribution networks
 
 ---
+
 
 ## 28. Learning Outcomes
 
@@ -944,6 +995,7 @@ This project demonstrates practical understanding of:
 
 ---
 
+
 ## 29. Conclusion
 
 The **Smart Delivery Route Optimization System** successfully demonstrates how data structures and algorithms can be applied to a practical logistics problem.
@@ -953,6 +1005,7 @@ The project combines graph representation, shortest path algorithms, greedy sche
 The modular architecture makes the system easier to maintain, test, and extend. The project also provides a practical demonstration of how algorithmic techniques can support efficient delivery planning and route optimization.
 
 ---
+
 
 ## 30. Author
 
