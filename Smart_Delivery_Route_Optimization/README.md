@@ -1,4 +1,4 @@
-# Smart Delivery Route Optimization System
+## Smart Delivery Route Optimization System
 
 A Python-based intelligent delivery route optimization system that uses graph data structures, shortest-path algorithms, greedy scheduling techniques, benchmarking, validation, and visualization to improve delivery planning and route selection.
 
@@ -62,7 +62,7 @@ The main objectives of the project are:
 
 ---
 
-# 4. Key Features
+## 4. Key Features
 
 ## 4.1 Delivery Location Management
 
@@ -109,7 +109,7 @@ This helps in efficient route searching when suitable coordinate information is 
 
 ---
 
-# 5. System Architecture
+## 5. System Architecture
 
 The project follows a modular architecture.
 
@@ -143,7 +143,7 @@ Each module performs a specific responsibility, making the system easier to unde
 
 ---
 
-# 6. Project Modules
+## 6. Project Modules
 
 ## 6.1 main.py
 
@@ -263,7 +263,7 @@ It checks:
 
 ---
 
-# 7. Data Structures Used
+## 7. Data Structures Used
 
 ## 7.1 Dictionary
 
@@ -327,7 +327,7 @@ module is used for heap operations.
 
 ---
 
-# 8. Algorithms Implemented
+## 8. Algorithms Implemented
 
 ## 8.1 Dijkstra's Algorithm
 
@@ -365,7 +365,7 @@ Where:
 
 ---
 
-# 9. A* Algorithm
+## 9. A* Algorithm
 
 A* is a heuristic-based pathfinding algorithm.
 
@@ -401,7 +401,7 @@ O(V + E)
 
 ---
 
-# 10. Delivery Scheduling
+## 10. Delivery Scheduling
 
 The system provides multiple scheduling strategies.
 
@@ -460,7 +460,7 @@ O(n log n)
 
 ---
 
-# 11. Vehicle Loading Optimization
+## 11. Vehicle Loading Optimization
 
 The project also provides a greedy vehicle-loading strategy.
 
@@ -484,7 +484,7 @@ This approach is based on a greedy / knapsack-style strategy.
 
 ---
 
-# 12. Benchmarking
+## 12. Benchmarking
 
 Performance benchmarking is an important part of the project.
 
@@ -527,7 +527,7 @@ Actual runtime values depend on the computer and execution environment.
 
 ---
 
-# 13. Validation and Testing
+## 13. Validation and Testing
 
 The system includes multiple validation scenarios.
 
@@ -586,7 +586,7 @@ Tests a graph with a large number of connections between nodes.
 
 ---
 
-# 14. Complexity Analysis
+## 14. Complexity Analysis
 
 | Operation / Algorithm | Time Complexity | Space Complexity |
 |---|---|---|
@@ -602,7 +602,7 @@ Tests a graph with a large number of connections between nodes.
 
 ---
 
-# 15. Time and Space Complexity Concepts
+## 15. Time and Space Complexity Concepts
 
 The project uses standard asymptotic analysis.
 
@@ -629,7 +629,7 @@ E = Number of edges / roads
 
 ---
 
-# 16. Visualization
+## 16. Visualization
 
 The system provides three major visual outputs.
 
@@ -671,7 +671,7 @@ This helps analyze how execution time changes as the graph size increases.
 
 ---
 
-# 17. Technology Stack
+## 17. Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -687,7 +687,7 @@ This helps analyze how execution time changes as the graph size increases.
 
 ---
 
-# 18. Installation Requirements
+## 18. Installation Requirements
 
 The project requires Python and the following external libraries:
 
@@ -710,7 +710,7 @@ python -m pip install -r requirements.txt
 
 ---
 
-# 19. How to Run the Project
+## 19. How to Run the Project
 
 ## Step 1 — Open Project
 
@@ -758,7 +758,7 @@ Run 'main'
 
 ---
 
-# 20. Main Menu
+## 20. Main Menu
 
 The application provides the following options:
 
@@ -784,7 +784,7 @@ The application provides the following options:
 
 ---
 
-# 21. Sample Route
+## 21. Sample Route
 
 A sample delivery network contains:
 
@@ -806,7 +806,7 @@ The system calculates the total route distance automatically.
 
 ---
 
-# 22. Project Directory Structure
+## 22. Project Directory Structure
 
 ```text
 Smart_Delivery_Route_Optimization/
@@ -838,7 +838,7 @@ Smart_Delivery_Route_Optimization/
 
 ---
 
-# 23. Input Validation
+## 23. Input Validation
 
 The system validates several types of incorrect input.
 
@@ -857,7 +857,7 @@ This prevents invalid graph data from being added to the system.
 
 ---
 
-# 24. Advantages of the System
+## 24. Advantages of the System
 
 The system provides the following benefits:
 
@@ -873,7 +873,7 @@ The system provides the following benefits:
 
 ---
 
-# 25. Limitations
+## 25. Limitations
 
 The current project is an academic prototype.
 
@@ -890,7 +890,7 @@ These features can be added in future versions.
 
 ---
 
-# 26. Future Enhancements
+##26. Future Enhancements
 
 The project can be extended with:
 
@@ -907,7 +907,7 @@ The project can be extended with:
 
 ---
 
-# 27. Applications
+## 27. Applications
 
 The system can be useful in:
 
@@ -922,7 +922,7 @@ The system can be useful in:
 
 ---
 
-# 28. Learning Outcomes
+## 28. Learning Outcomes
 
 This project demonstrates practical understanding of:
 
@@ -944,7 +944,7 @@ This project demonstrates practical understanding of:
 
 ---
 
-# 29. Conclusion
+## 29. Conclusion
 
 The **Smart Delivery Route Optimization System** successfully demonstrates how data structures and algorithms can be applied to a practical logistics problem.
 
@@ -960,5 +960,6 @@ The modular architecture makes the system easier to maintain, test, and extend. 
 **MCA AI & ML**  
 **Roll No.: 2601940062**
 
-**Project:** Smart Delivery Route Optimization System#   - S m a r t _ D e l i v e r y _ R o u t e _ O p t i m i z a t i o n _ S y s t e m  
+**Project:** Smart Delivery Route Optimization System
+ 
  
