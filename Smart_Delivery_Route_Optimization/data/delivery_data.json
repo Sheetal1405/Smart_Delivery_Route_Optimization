@@ -1,0 +1,72 @@
+{
+    "locations": [
+        {
+            "id": "D1",
+            "name": "Main Depot",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "id": "H1",
+            "name": "Gurgaon Hub",
+            "x": 3,
+            "y": 4
+        },
+        {
+            "id": "H2",
+            "name": "Delhi Hub",
+            "x": 8,
+            "y": 3
+        },
+        {
+            "id": "C1",
+            "name": "Customer 1",
+            "x": 10,
+            "y": 5
+        },
+        {
+            "id": "C2",
+            "name": "Customer 2",
+            "x": 6,
+            "y": 8
+        }
+    ],
+
+    "roads": [
+        {
+            "source": "D1",
+            "destination": "H1",
+            "distance": 5
+        },
+        {
+            "source": "D1",
+            "destination": "H2",
+            "distance": 9
+        },
+        {
+            "source": "H1",
+            "destination": "H2",
+            "distance": 6
+        },
+        {
+            "source": "H1",
+            "destination": "C1",
+            "distance": 7
+        },
+        {
+            "source": "H2",
+            "destination": "C1",
+            "distance": 3
+        },
+        {
+            "source": "H1",
+            "destination": "C2",
+            "distance": 6
+        },
+        {
+            "source": "C2",
+            "destination": "C1",
+            "distance": 5
+        }
+    ]
+}
